@@ -21,7 +21,7 @@ $ git clone https://github.com/nass15456/GL_project.git
 </pre>
 
 
-**lanncer la GUI**
+**Lanncer la GUI**
 
 Avant de pouvoir commencer, vous devez vous assurer que vous avez installé quelques dépendances.
 
