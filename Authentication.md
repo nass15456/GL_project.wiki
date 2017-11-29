@@ -4,7 +4,7 @@ Pour s'authentifier l'utilisateur doit spécifier l'url de l'Api et le nom d'uti
 login=value1&password=value2
 </pre>
 
-Il faut donc envoyer les données sous cette format au service Authentification 
+Il faut donc envoyer les données sous ce format au service Authentification 
 
 
 <pre>
