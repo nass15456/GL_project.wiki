@@ -1,4 +1,4 @@
-Permet de faire le routage entre les pages ( Component ) 
+Le Routing Permet de faire le routage entre les pages ( Component ) 
 Pour ce faire on doit importer le service de routage : 
 
 <pre>
@@ -24,7 +24,7 @@ une fois la route est défini on ajoute la balise router-outlet, lorsque l'URL d
 
 <pre>
 &lt;router-outlet&gt;&lt;/router-outlet&gt;
-le contenu de la page acount est affiché ici.
+Le contenu de la page acount est affiché ici.
 </pre>
 
 
