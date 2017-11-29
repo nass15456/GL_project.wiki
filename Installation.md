@@ -66,5 +66,5 @@ Si vous rencontrer des problèmes de sécurité avec le navigateur Chrome lancer
 chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security
 </pre> 
 
-Pour lancer l'API sous linux veuillez consulter le lien suivant : [API](https://github.com/pja35/SXP/wiki/Installation).
+**Pour lancer l'API sous linux veuillez consulter le lien suivant :** [API](https://github.com/pja35/SXP/wiki/Installation).
 
