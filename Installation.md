@@ -32,10 +32,10 @@ Angular-CLI (Interface de ligne de commande)
 Pour installer Node.js : 
 
 Visitez la page de [téléchargement Node.js](https://nodejs.org/en/download/) et choisissez l'installateur Windows ou Mac en fonction de votre système d'exploitation.
-Acceptez le contrat, choisissez un dossier d'installation et appuyez sur Suivant  sur la page Installation personnalisée. Par défaut, il va installer le gestionnaire de paquets npm  dont nous aurons besoin.
-Après son installation, fermez votre console / ligne de commande et rechargez-le. Vous pouvez maintenant exécuter la  commande node -v Â et vous obtiendrez le numéro de version actuel.
+Acceptez le contrat, choisissez un dossier d'installation et appuyez sur Suivant  sur la page Installation personnalisée. Par défaut, il faut installer le gestionnaire de paquets npm  dont nous aurons besoin.
+Après son installation, fermez votre console / ligne de commande et rechargez-le. Vous pouvez maintenant exécuter la  commande node -v  et vous obtiendrez le numéro de version actuel.
 
-Ensuite, nous devons installer l' Angular-CLI . Cet outil vous permet de créer des projets Angular ainsi que de vous aider avec diverses tâches de développement.
+Ensuite, nous devons installer l'Angular-CLI . Cet outil vous permet de créer des projets Angular ainsi que de vous aider avec diverses tâches de développement.
 
 Sur la console, tapez:
 
