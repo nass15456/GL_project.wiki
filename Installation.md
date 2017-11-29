@@ -21,7 +21,7 @@ $ git clone https://github.com/nass15456/GL_project.git
 </pre>
 
 
-**lanncer la GUI : **
+**lanncer la GUI**
 
 Avant de pouvoir commencer, vous devez vous assurer que vous avez installé quelques dépendances.
 
@@ -45,7 +45,8 @@ Sur la console, tapez:
 </pre>
 
 
-**Lancer l' API : **
+**Lancer l' API**
+
 Pour lancer l'API sous Windows il faut utiliser un IDE qui supporte Grade tel-que : Eclipse,IntillijIdea,il suffit juste de faire build puis run   
 
 
