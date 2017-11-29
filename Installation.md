@@ -42,8 +42,19 @@ Sur la console, tapez:
 <pre>
 > npm install -g @angular/cli
 
+
+
 </pre>
 
+
+une fois npm est installé on lance l'application 
+ <pre>
+> cd /GL_project
+> ng serve 
+
+
+
+</pre>
 
 **Lancer l' API**
 
