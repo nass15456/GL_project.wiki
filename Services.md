@@ -67,3 +67,28 @@ export class AlertService {
 
 </pre >
 
+
+Pour injecter le service on doit l'ajouter dans la liste des provider dans AppModules
+
+
+
+<pre>
+
+  providers: [AlertService],
+
+</pre>
+
+pour injecter le service dans un Component on doit d'abord l'importer dans le Componenet  : 
+
+<pre>
+
+import { AlertService } from './alert.service';
+</pre>
+
+
+Puis on l’instancie dans le constructeur : 
+
+
+<pre>
+ constructor(   private alertService:AlertService, );
+</pre>
