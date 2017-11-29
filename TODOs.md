@@ -12,9 +12,9 @@ Fait :
 </pre>
 Non fait:
 <pre>
-    send message
+    send message (bug)
     add contract 
-    search items
+    search items (bug)
     show message box
     
 </pre>
