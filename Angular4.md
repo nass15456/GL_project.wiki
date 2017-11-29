@@ -1,4 +1,4 @@
--- Angularjs vs Angular2/4 --
+# - Angularjs vs Angular2/4 --
 
 -Angularjs est basé sur les MVC.
 -Angular2/4 sont basés sur les services/ controlleurs.
@@ -9,7 +9,7 @@
 
 
 
---typescript vs java script --
+# --typescript vs java script --
 
 TypeScript : est un sur-ensemble de JavaScript qui fournit principalement un typage, des classes et des interfaces statiques optionnels. L'un des grands avantages est de permettre aux IDE de fournir un environnement plus riche pour repérer les erreurs courantes lorsque vous tapez le code.
 
@@ -45,7 +45,7 @@ let password = getPassword('false'); // throws: error TS2345: Argument of type '
 
 
 
- --Angular4 vs Angular2--
+#  --Angular4 vs Angular2--
 
 Angular4 est compatible avec les versions plus récentes typeScript 2.1 et typeScript 2.2 Cela aide à mieux vérifier le type
 
