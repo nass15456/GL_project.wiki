@@ -9,7 +9,7 @@
 
 
 
-# --typescript vs java script --
+# --Typescript vs java script --
 
 TypeScript : est un sur-ensemble de JavaScript qui fournit principalement un typage, des classes et des interfaces statiques optionnels. L'un des grands avantages est de permettre aux IDE de fournir un environnement plus riche pour repérer les erreurs courantes lorsque vous tapez le code.
 
