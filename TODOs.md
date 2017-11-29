@@ -7,12 +7,12 @@ Fait :
      show items 
      add items
      show contract 
-     send message
      change password
      acount    
 </pre>
 Non fait:
 <pre>
+    send message
     add contract 
     search items
     show message box
