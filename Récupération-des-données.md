@@ -12,9 +12,9 @@ Après l'authentification on stocke une variable **token** dans **localeStorage*
   }
 </pre>
 
-cette  fonction permet d’ajouter la variable token à notre entente de requette sous le nom Auth-Token.
+Cette  fonction permet d’ajouter la variable token à notre entéte de raquette sous le nom Auth-Token.
 
-il suffit juste d'envoyer une requette **GET** à l'API en intégrant cette fonction dans notre code : 
+Il suffit juste d'envoyer une requette **GET** à l'API en intégrant cette fonction dans notre code : 
 
 
 <pre>
