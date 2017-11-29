@@ -66,4 +66,4 @@ Si vous rencontrer des problèmes de sécurité avec le navigateur Chrome lancer
 chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security
 </pre> 
 
-
+Lancement du back end sous linux:
