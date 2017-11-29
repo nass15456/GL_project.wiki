@@ -1,4 +1,4 @@
-**Install git**
+**Installer git**
 
 <pre>
 
