@@ -50,5 +50,9 @@ Sur la console, tapez:
 Pour lancer l'API sous Windows il faut utiliser un IDE qui supporte Grade tel-que : Eclipse,IntillijIdea,il suffit juste de faire build puis run   
 
 
+Si vous rencontrer des problèmes de sécurité avec le navigateur Chrome lancer la fenêtre éxecuter de Windows et tapez : 
+<pre>
+chrome.exe --user-data-dir="C:/Chrome dev session" --disable-web-security
+</pre> 
 
 
