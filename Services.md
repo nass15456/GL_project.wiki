@@ -59,8 +59,11 @@ export class AlertService {
 </pre> 
 
 
-une fois le service est appelé un message est envoyé a notre Component Alert , et l'Alert sera affichée selon le message reçu : 
+'une fois le service est appelé un message est envoyé a notre Component Alert , et l'Alert sera affichée selon le message reçu : 
 <pre>
-<div class="fix" *ngIf="message" [ngClass]="{ 'alert': message, 'alert-success': message.type === 'success', 'alert-danger': message.type === 'error' }">{{message.text}}</div>
+
+<div class="fix" *ngIf="message" [ngClass]="{ 'alert': message, 'alert-success': message.type === 'success', 'alert-danger': message.type === 'error' }">{{message.text}}</div>'
+
+
 </pre >
 
