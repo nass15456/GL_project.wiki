@@ -47,7 +47,7 @@ Sur la console, tapez:
 </pre>
 
 
-une fois npm est installé on lance l'application 
+une fois npm est installé et on lance l'application 
  <pre>
 > cd /GL_project
 > ng serve 
